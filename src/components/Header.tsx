@@ -1,5 +1,6 @@
 import {
   AlertCircle,
+  Bot,
   Check,
   CheckCircle2,
   ChevronDown,
@@ -94,6 +95,13 @@ export function Header({
             <span className="brand-badge">STUDIO</span>
           </span>
           <span className="brand-tagline">把文字写成作品</span>
+        </span>
+        <span
+          className="brand-ai"
+          title="AI 编写说明：本项目由 AI 编程助手（DeepSeek Harness）编写"
+        >
+          <Bot size={11} aria-hidden="true" />
+          AI 编写
         </span>
       </a>
 

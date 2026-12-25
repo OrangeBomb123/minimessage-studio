@@ -2,7 +2,7 @@
   "name": "minimessage-studio",
   "private": true,
   "version": "1.0.0",
-  "description": "A focused, offline-friendly MiniMessage editor with live Minecraft-style preview.",
+  "description": "AI-written MiniMessage Studio: an offline-friendly MiniMessage editor with live Minecraft-style preview.",
   "type": "module",
   "scripts": {
     "dev": "vite",

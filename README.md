@@ -1,5 +1,8 @@
 # MiniMessage Studio
 
+> [!IMPORTANT]
+> **AI 编写说明**：本项目由 AI 编程助手（DeepSeek Harness 的 `deepseek-flash` 模型）根据用户需求编写并迭代。除另有说明外，源代码、测试、示例、文档、发布脚本与工作流均由 AI 生成。使用或二次分发前，请按实际需求自行审查与测试。
+
 一款为 Minecraft 的 **[MiniMessage](https://docs.papermc.io/adventure/minimessage/format/)** 格式打造的可视化文本编辑器：左边写标签，右边即时看到类似游戏内聊天栏的效果。纯前端、可离线运行，并内置语法检查、标签补全、素材库与导出能力。
 
 **在线体验**：[MiniMessage Studio on GitHub Pages](https://orangebomb123.github.io/minimessage-studio/) · **GitHub 仓库**：[OrangeBomb123/minimessage-studio](https://github.com/OrangeBomb123/minimessage-studio)
@@ -179,3 +182,5 @@ dist/index.html               可直接打开的单文件构建产物
 ## 许可与致谢
 
 本项目为独立实现，与 PaperMC / Kyori Adventure 官方无隶属关系。MiniMessage 语法与部分文档描述参考 [Adventure 官方格式文档](https://docs.papermc.io/adventure/minimessage/format/)。字体与图标遵循各自的开源许可。
+
+本项目由 AI 编程助手编写，详见顶部的 **AI 编写说明**。

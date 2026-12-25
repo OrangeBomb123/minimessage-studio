@@ -1,4 +1,4 @@
-import { BookOpenText, CornerDownRight, Sparkles, X } from 'lucide-react';
+import { Bot, BookOpenText, CornerDownRight, Sparkles, X } from 'lucide-react';
 import { useEffect, useRef, type MouseEvent } from 'react';
 import {
   DOC_BY_ID,
@@ -224,11 +224,21 @@ export function HelpModal({ open, onClose, copyText }: HelpModalProps) {
             ))}
 
             <footer className="help-footer">
-              <Sparkles size={14} />
-              <span>
-                预览基于 Adventure 默认宽松模式实现；服务器、代理与资源包可能限制部分标签。
-                在正式上线前，请在目标环境中确认最终效果。
-              </span>
+              <Sparkles size={14} aria-hidden="true" />
+              <div className="help-footer-copy">
+                <p>
+                  预览基于 Adventure 默认宽松模式实现；服务器、代理与资源包可能限制部分标签。
+                  在正式上线前，请在目标环境中确认最终效果。
+                </p>
+                <p className="help-ai-note">
+                  <Bot size={13} aria-hidden="true" />
+                  <span>
+                    <strong>AI 编写说明：</strong>
+                    本项目由 AI 编程助手（DeepSeek Harness 的 deepseek-flash 模型）编写与迭代；
+                    在正式使用前，请按你的场景审查与测试。
+                  </span>
+                </p>
+              </div>
             </footer>
           </div>
         </div>

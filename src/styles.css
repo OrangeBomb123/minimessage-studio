@@ -272,6 +272,27 @@ a:focus-visible {
   letter-spacing: 0.13em;
 }
 
+.brand-ai {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 6px;
+  border: 1px solid rgba(255, 215, 106, 0.26);
+  border-radius: 5px;
+  background: rgba(255, 215, 106, 0.085);
+  color: #ffe09a;
+  font-family: var(--font-sans);
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.brand-ai svg {
+  flex: none;
+}
+
 .brand-tagline {
   color: var(--faint);
   font-size: 10.5px;
@@ -1185,6 +1206,23 @@ a:focus-visible {
   color: var(--faint);
   font-size: 9.5px;
   letter-spacing: 0.01em;
+}
+
+.ai-note {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 3px;
+  color: #c7b487;
+  font-size: 9.5px;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+}
+
+.ai-note svg {
+  flex: none;
+  color: #ffd980;
+  opacity: 0.9;
 }
 
 .help-card {
@@ -3423,11 +3461,43 @@ kbd {
   line-height: 1.7;
 }
 
-.help-footer svg {
+.help-footer > svg {
   flex: none;
   margin-top: 3px;
   color: var(--accent);
   opacity: 0.75;
+}
+
+.help-footer-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.help-footer-copy p {
+  margin: 0;
+}
+
+.help-ai-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding-top: 7px;
+  border-top: 1px solid rgba(255, 215, 106, 0.14);
+  color: var(--text-soft);
+}
+
+.help-ai-note svg {
+  flex: none;
+  margin-top: 3px;
+  color: #ffd980;
+  opacity: 0.92;
+}
+
+.help-ai-note strong {
+  color: #ffe09a;
+  font-weight: 600;
 }
 
 /* Confirm dialog */
@@ -3994,7 +4064,11 @@ kbd {
 }
 
 @media (max-width: 520px) {
-  .brand {
+  .brand-mark {
+    display: none;
+  }
+
+  .save-state {
     display: none;
   }
 

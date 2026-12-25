@@ -1,5 +1,6 @@
 import {
   ArrowUpRight,
+  Bot,
   BookOpenText,
   Bold,
   Braces,
@@ -254,6 +255,13 @@ export function Sidebar({ onInsertDoc, onInsertColor, onOpenHelp, mobileOpen = f
         <div className="local-note">
           <HardDrive size={12} aria-hidden="true" />
           草稿只保存在这台设备
+        </div>
+        <div
+          className="ai-note"
+          title="AI 编写说明：本项目由 AI 编程助手（DeepSeek Harness）编写；详情见 README 与语法速查"
+        >
+          <Bot size={12} aria-hidden="true" />
+          <span>AI 编写 · DeepSeek Harness</span>
         </div>
         <button type="button" className="help-card" onClick={onOpenHelp}>
           <span className="help-card-icon" aria-hidden="true">
