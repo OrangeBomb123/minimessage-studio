@@ -1,0 +1,42 @@
+{
+  "name": "minimessage-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A focused, offline-friendly MiniMessage editor with live Minecraft-style preview.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:ui": "node scripts/ui-check.mjs",
+    "check:responsive": "node scripts/mobile-check.mjs",
+    "check:features": "node scripts/feature-check.mjs",
+    "check:offline": "node scripts/offline-check.mjs",
+    "check:browser": "npm run check:offline && npm run check:ui && npm run check:responsive && npm run check:features"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.19.1",
+    "@codemirror/commands": "^6.10.1",
+    "@codemirror/language": "^6.12.1",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.40.0",
+    "@fontsource-variable/jetbrains-mono": "^5.2.8",
+    "@fontsource-variable/space-grotesk": "^5.2.10",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.66.1",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5",
+    "vite-plugin-singlefile": "^2.1.0",
+    "vitest": "^2.1.8"
+  }
+}
