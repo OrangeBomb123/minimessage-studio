@@ -2,10 +2,13 @@
 
 一款为 Minecraft 的 **[MiniMessage](https://docs.papermc.io/adventure/minimessage/format/)** 格式打造的可视化文本编辑器：左边写标签，右边即时看到类似游戏内聊天栏的效果。纯前端、可离线运行，并内置语法检查、标签补全、素材库与导出能力。
 
+**在线体验**：[MiniMessage Studio on GitHub Pages](https://orangebomb123.github.io/minimessage-studio/) · **GitHub 仓库**：[OrangeBomb123/minimessage-studio](https://github.com/OrangeBomb123/minimessage-studio)
+
 ![MiniMessage Studio 界面](docs/screenshot.png)
 
 ## 立即使用
 
+- **在线使用**：打开 [MiniMessage Studio](https://orangebomb123.github.io/minimessage-studio/)。页面由 GitHub Pages 托管，每次推送到 `main` 都会自动重新构建发布。
 - **推荐**：双击 [`start-editor.bat`](start-editor.bat)。如果已有构建产物，会直接用默认浏览器打开；没有时会先自动安装依赖并构建。
 - 也可以直接双击打开 [`dist/index.html`](dist/index.html)。它是一个**单文件离线应用**：脚本、样式和字体都已内联，不需要服务器，也不需要联网。
 - 首次打开会载入一个欢迎示例；之后每次编辑和标题都会自动保存在浏览器本地（`localStorage`）。
@@ -166,6 +169,12 @@ dist/index.html               可直接打开的单文件构建产物
 - 本地打包字体：Space Grotesk、JetBrains Mono、Pixelify Sans（均为 SIL OFL 1.1）
 - **Vitest** 单元测试、**playwright-core** 浏览器检查
 - **vite-plugin-singlefile** 生成离线单 HTML
+
+## 部署到 GitHub Pages
+
+- 仓库已启用 GitHub Pages 的 **GitHub Actions** 发布方式（Settings → Pages → Source: GitHub Actions）。
+- 工作流 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) 在推送到 `main` 或手动派发时执行：`npm ci` → `npm test` → `npm run build` → 上传 `dist` → `actions/deploy-pages`。
+- 站点地址：[https://orangebomb123.github.io/minimessage-studio/](https://orangebomb123.github.io/minimessage-studio/)。构建使用相对路径并内联全部资源，因此可直接在子路径 `/minimessage-studio/` 下运行。
 
 ## 许可与致谢
 
