@@ -51,12 +51,12 @@ export const MESSAGE_EXAMPLES: MessageExample[] = [
   {
     id: 'rainbow',
     name: '彩虹派对',
-    description: 'rainbow、pride、transition 与混淆文字',
+    description: 'rainbow、shadow、transition 与混淆文字',
     swatch: ['#FF8FC7', '#FFD76A', '#7CF7C4'],
     content: [
       '<rainbow><bold>✧ 彩虹派对 · 一起发光 ✧</bold></rainbow>',
       '<white>欢迎来到 </white><gradient:#FF8FC7:#FFD76A:#7CF7C4:#62A8FF><bold>Color Fest</bold></gradient><white>！</white>',
-      '<gray>全场特效：</gray><pride:progress>Progress Pride</pride> <dark_gray>/</dark_gray> <pride:trans>Trans Pride</pride> <dark_gray>/</dark_gray> <transition:#FFD76A:#FF8FC7:0.5>Sunset Glow</transition>',
+      '<gray>全场特效：</gray><shadow:#FF8FC7:0.6>霓虹光影</shadow> <dark_gray>/</dark_gray> <transition:#FFD76A:#FF8FC7:0.5>Sunset Glow</transition>',
       "<yellow>✦</yellow> <hover:show_text:'<rainbow>谢谢你来到这里！</rainbow>'><obfuscated>Mystery!</obfuscated></hover> <gray>把鼠标放在神秘文字上</gray>",
     ].join('\n'),
   },

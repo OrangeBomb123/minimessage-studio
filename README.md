@@ -31,8 +31,8 @@
   - 输入 `<` 或 `</` 自动弹出补全；选择补全项后会插入成对标签，并可用 `Tab` 在颜色、参数和正文占位符之间跳转。
   - 工具栏一键包裹/取消样式；选区为空时会插入带选中占位符的示例。
 - **素材库**
-  - 25 个标准标签的快捷入口：文字样式、渐变/彩虹/过渡/骄傲旗帜、交互事件与数据标签。
-  - 16 个 Minecraft 命名色色板与中文色名（素材库共 41 个快捷项）；直接点击即可为选区上色。
+  - 24 个标准标签的快捷入口：文字样式、渐变/彩虹/过渡、交互事件与数据标签。
+  - 16 个 Minecraft 命名色色板与中文色名（素材库共 40 个快捷项）；直接点击即可为选区上色。
   - 支持搜索标签名、标题、说明与颜色。
 - **诊断与结构**
   - 实时列出错误、警告与提示；点击任意一条可选中并定位到编辑器中的对应位置。
@@ -44,7 +44,7 @@
   - 复制 MiniMessage 源文本、纯文本或组件 JSON。
   - Ctrl+S 立即保存并提示。
 - **语法速查**
-  - 内置完整的中文速查手册：16 种命名色、参数规则、转义、交互与数据标签。点击色块可复制对应标签。
+  - 内置中文速查手册：16 种命名色、参数规则、转义、交互与数据标签。点击色块可复制对应标签。
 
 ## 快捷键
 
@@ -67,11 +67,13 @@
 | --- | --- |
 | 颜色 | 16 个命名色（`black` … `white`，含 `grey` / `dark_grey` 拼写）、`<#RRGGBB>`、`<color:…>` / `<colour>` / `<c>` |
 | 文字样式 | `<bold>` / `<b>`、`<italic>` / `<em>` / `<i>`、`<underlined>` / `<u>`、`<strikethrough>` / `<st>`、`<obfuscated>` / `<obf>`；支持 `:false` 与取反写法（如 `<!bold>`）；`<reset>` |
-| 动态颜色 | `<gradient>`、`<rainbow>`、`<transition>`、`<pride>`；`<shadow>` 与 `<!shadow>` |
+| 动态颜色 | `<gradient>`、`<rainbow>`、`<transition>`；`<shadow>` 与 `<!shadow>` |
 | 点击事件 | `<click:…>`：`open_url`、`open_file`、`run_command`、`suggest_command`、`change_page`、`copy_to_clipboard`、`custom` |
 | 悬停事件 | `<hover:show_text:'…'>`、`<hover:show_item:…>`、`<hover:show_entity:…>` |
 | 交互 | `<insert:…>` |
 | 数据与占位 | `<newline>` / `<br>`、`<key:…>`、`<lang:…>` / `<tr>` / `<translate>`、`<lang_or:…>`、`<selector:…>` / `<sel>`、`<score:…>`、`<nbt:…>` / `<data>`、`<sprite:…>`、`<head:…>`、`<font:…>` |
+
+为兼容已有稿件，解析器仍会识别少量未列入本表的官方标签；它们不出现在速查、补全或示例中。
 
 补充说明：
 
@@ -80,7 +82,6 @@
 - `<gradient>` / `<transition>` 的最后一个纯数字参数会被当作 `phase`（-1 到 1）。超范围时会给出提示并按边界处理。
 - `<rainbow:!0.5>` 中 `!` 表示反向，后面的数字是 phase。
 - `<gradient>` 不写颜色时，预览按彩虹色处理（官方文档也展示了无参数写法）。
-- 支持的骄傲旗帜：`pride`、`progress`、`trans`、`bi`、`pan`、`nb`、`lesbian`、`ace`、`agender`、`demisexual`、`genderqueer`、`genderfluid`、`intersex`、`aro`、`baker`、`philly`、`queer`、`gay`、`bigender`、`demigender`、`femboy`。
 
 更详细的说明与示例可打开应用左下角的“语法速查”，或直接阅读 [Adventure 官方格式文档](https://docs.papermc.io/adventure/minimessage/format/)。
 
@@ -88,7 +89,7 @@
 
 这是一个浏览器内的前端预览工具，不是服务端 Adventure 运行时：
 
-- **颜色**：渐变、彩虹、过渡和骄傲旗帜会按字符展开为精确的十六进制颜色；`phase` 使用近似偏移。`gradient` 内部再写显式颜色标签时，子颜色会覆盖渐变。
+- **颜色**：渐变、彩虹和过渡会按字符展开为精确的十六进制颜色；`phase` 使用近似偏移。`gradient` 内部再写显式颜色标签时，子颜色会覆盖渐变。
 - **服务端解析标签**：`selector`、`score`、`nbt`、`sprite`、`head` 等需要服务器或资源包才能解析的内容，预览会显示易读的占位文本/像素头像，并在下方诊断/结构树中照常参与解析。
 - **本地化**：内置少量常用中文翻译（如 `block.minecraft.diamond_block` → 钻石块），其余 `<lang>` 键会显示键名本身；`lang_or` 使用回退文本。
 - **混淆文字**：用轻微透明度/字距闪烁示意，不会替换成随机字符；在减少动态效果的系统设置下会自动停用。

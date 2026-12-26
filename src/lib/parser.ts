@@ -800,9 +800,9 @@ function parsePayload(
             sink.add(
               'warning',
               'unknown_pride_flag',
-              `未知的骄傲旗帜 “${args[0]}”，预览已回退为彩虹旗。`,
+              `未知的旗帜名称 “${args[0]}”，预览已回退为默认彩虹配色。`,
               ...argSpan(token, 0),
-              '可用的旗帜包括 pride、trans、bi、pan、nb、lesbian、ace、agender、gay 等。',
+              '请检查旗帜名称的拼写；省略参数时会使用默认彩虹配色。',
             );
           }
           if (args.length > 1 && args[1] !== '') {

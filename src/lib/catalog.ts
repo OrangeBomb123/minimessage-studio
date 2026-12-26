@@ -161,20 +161,6 @@ export const TAG_DOCS: TagDoc[] = [
     example: '<transition:green:gold:0.5>统一变色文字</transition>',
   },
   {
-    id: 'pride',
-    aliases: [],
-    category: 'effect',
-    title: '骄傲旗帜',
-    summary: '用旗帜配色绘制文字',
-    description:
-      '使用骄傲旗帜配色绘制文字。可选旗帜名与 phase，例如 <pride:trans>、<pride:bi:0.5>。支持 pride、progress、trans、bi、pan、nb、lesbian、ace、agender、demisexual、genderqueer、genderfluid、intersex、aro、baker、philly、queer、gay、bigender、demigender、femboy。',
-    sample: '<pride:pride>骄傲月快乐</pride>',
-    body: '骄傲月快乐',
-    template: 'pride:$\{1:pride}>$\{2:骄傲月快乐}</pride>',
-    closable: true,
-    example: '<pride:trans>跨性别骄傲</pride>',
-  },
-  {
     id: 'hover',
     aliases: [],
     category: 'event',
@@ -375,8 +361,8 @@ export const HELP_SECTIONS: { id: string; title: string; subtitle: string; docs:
   {
     id: 'colors',
     title: '颜色与动态上色',
-    subtitle: '命名色、十六进制、渐变与旗帜',
-    docs: ['color', 'gradient', 'rainbow', 'transition', 'pride', 'shadow'],
+    subtitle: '命名色、十六进制、渐变与阴影',
+    docs: ['color', 'gradient', 'rainbow', 'transition', 'shadow'],
   },
   {
     id: 'interaction',
@@ -405,16 +391,4 @@ export const HELP_TIPS: { title: string; text: string }[] = [
     title: '引号参数',
     text: "包含冒号、空格或尖括号的参数请用成对的单引号或双引号包住，例如 <hover:show_text:'<yellow>你好</yellow>'>。",
   },
-];
-
-export const PRIDE_QUICK_GUIDE = [
-  'pride',
-  'progress',
-  'trans',
-  'bi',
-  'pan',
-  'nb',
-  'lesbian',
-  'ace',
-  'gay',
 ];

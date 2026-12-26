@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { TAG_DOCS } from '../catalog';
 import { MESSAGE_EXAMPLES } from '../examples';
 import { componentJsonToString } from '../export';
 import { lexMiniMessage, offsetToLineColumn, parseMiniMessage } from '../parser';
@@ -187,7 +188,7 @@ describe('MiniMessage parser and diagnostics', () => {
       '<shadow:yellow>Hello <shadow:aqua:0.5>World</shadow>!',
       '<yellow><bold>Hello <reset>world!',
       '<click:run_command:/seed>Click</click> to show the world seed!',
-      'Click <click:copy_to_clipboard:Haha you suck> this </click>to copy your score!',
+      'Click <click:copy_to_clipboard:Haha you rock> this </click>to copy your score!',
       "<hover:show_text:'<red>test'>TEST",
       "<hover:show_item:diamond_sword:1:enchantments:'{sharpness:3,knockback:2}'>Very sharp sword!</hover>",
       'Press <red><key:key.jump> to jump!',
@@ -390,6 +391,12 @@ describe('MiniMessage renderer', () => {
       expect(actionable, `${example.name}: ${actionable.map((diag) => diag.message).join(' / ')}`).toEqual([]);
       expect(renderParsed(parsed).plainText.length).toBeGreaterThan(20);
     }
+  });
+
+  it('keeps legacy flag tags out of editor guides and bundled templates', () => {
+    expect(TAG_DOCS.some((doc) => doc.id === 'pride')).toBe(false);
+    expect(MESSAGE_EXAMPLES.every((example) => !/<pride\b/i.test(example.content))).toBe(true);
+    expect(MESSAGE_EXAMPLES.every((example) => !/pride/i.test(example.description))).toBe(true);
   });
 });
 
